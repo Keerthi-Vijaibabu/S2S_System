@@ -1,0 +1,14 @@
+{
+  "input_audio": "sample_00002.wav",
+  "sample_rate": 16000,
+  "original_duration": 9.823,
+  "feature_shape": [
+    490,
+    768
+  ],
+  "tamil_unit_count": 490,
+  "english_unit_count": 1500,
+  "expanded_unit_count": 3000,
+  "eos_reached": false,
+  "translated_duration": 60.0
+}

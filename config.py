@@ -87,3 +87,30 @@ UNITS_DIR = PROJECT_ROOT / "mHuBERT" / "tamil_kmeans_units"
 
 SAMPLE_FLAC = PROJECT_ROOT / "tamil_sample.flac"
 SAMPLE_WAV_16K = PROJECT_ROOT / "tamil_sample_16k.wav"
+
+
+# English dataset confs
+conf = {
+    "metadata_path": str(PROJECT_ROOT / "tamil_english_s2st" / "manifest.csv"),
+    "audio_root": str(PROJECT_ROOT),
+    "output_dir": str(PROJECT_ROOT / "english_units"),
+
+    "records_key": "samples",
+    "id_key": "sample_id",
+    "audio_key": "english_audio_path",
+    "split_key": "split",
+    "train_split": "train",
+
+    "model_id": "utter-project/mHuBERT-147",
+    "revision": None,
+    "layer": 11,
+
+    "sample_rate": 16000,
+    "max_audio_seconds": 35,
+    "normalize_audio": False,
+    "sample_frames_per_utterance": 40,
+    "clusters": 1000,
+    "kmeans_batch_size": 4096,
+    "checkpoint_every_files": 100,
+    "seed": 42,
+}

@@ -55,11 +55,11 @@ from transformers import (
 # ============================================================
 
 # Number of successfully processed samples.
-NUM_SAMPLES = 10
+NUM_SAMPLES = None
 
 # Dataset split.
 # Use "train" for training data generation later.
-DATASET_SPLIT = "valid"
+DATASET_SPLIT = "train"
 
 # Use GPU if available.
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
@@ -364,7 +364,7 @@ def translate_tamil_to_english(text, models):
             **inputs,
             forced_bos_token_id=english_token_id,
             num_beams=4,
-            max_new_tokens=256,
+            max_new_tokens=512,
         )
 
     # Convert generated token IDs to human-readable English.
@@ -571,9 +571,9 @@ def main():
 
         successful = len(completed)
 
-        if successful >= NUM_SAMPLES:
-            print("Requested samples already processed.")
-            return
+        # if successful >= NUM_SAMPLES:
+        #     print("Requested samples already processed.")
+        #     return
 
         # Enumerate keeps stable sample IDs across restarts.
         for index, sample in enumerate(dataset):
@@ -669,11 +669,11 @@ def main():
 
                 print("Saved sample:", index)
                 print(
-                    f"Progress: {successful}/{NUM_SAMPLES}"
+                    f"Progress: {successful}"
                 )
-
-                if successful >= NUM_SAMPLES:
-                    break
+                #
+                # if successful >= NUM_SAMPLES:
+                #     break
 
             except Exception as error:
                 print("Failed sample:", index)

@@ -3,6 +3,11 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/english_units" />
+      <excludeFolder url="file://$MODULE_DIR$/tamil_english_s2st" />
+      <excludeFolder url="file://$MODULE_DIR$/tamil_full_units" />
+      <excludeFolder url="file://$MODULE_DIR$/tamil_kmeans_chunks" />
+      <excludeFolder url="file://$MODULE_DIR$/tamil_kmeans_chunks_test" />
     </content>
     <orderEntry type="jdk" jdkName="Python 3.13 (S2STranslator)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />

@@ -44,3 +44,6 @@ typing_extensions==4.16.0
 # ---------- Optional debugging ----------
 objprint==0.3.0
 viztracer==1.1.1
+
+#-----------Argument Parsing --------------
+librosa == 1.0.0
